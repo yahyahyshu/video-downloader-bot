@@ -233,6 +233,8 @@ ERROR_HINTS = [
     ("unexpected response from webpage", "الموقع رفض الطلب من السيرفر (غالباً حظر IP)."),
     ("timed out", "الاتصال بالسيرفر بطيء، جرب تاني."),
     ("requested format is not available", "الجودة دي مش متاحة دلوقتي، جرب جودة تانية."),
+    ("larger than max-filesize", "الفيديو أكبر من حد تليجرام (50 ميجا). اختار جودة أقل."),
+    ("file is larger than", "الفيديو أكبر من حد تليجرام (50 ميجا). اختار جودة أقل."),
 ]
 
 
